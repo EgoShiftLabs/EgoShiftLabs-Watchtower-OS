@@ -1,14 +1,14 @@
 {
   "schema": "watchtower-public-track-summary-v1",
   "policy": "weekly-two-horizons-v1",
-  "generatedAt": "2026-12-02T13:52:20.477Z",
+  "generatedAt": "2026-12-03T18:08:46.432Z",
   "created": 12,
-  "open": 8,
-  "resolved": 4,
+  "open": 6,
+  "resolved": 6,
   "unresolvedMissingData": 0,
-  "evaluated": 4,
+  "evaluated": 6,
   "accuracy": {
-    "persistence": 1,
+    "persistence": 0.6666666666666666,
     "rollingMean7": 0
   },
   "recentRecords": [
@@ -176,12 +176,12 @@
       "threshold": 32.858147322,
       "unit": "USD trillions",
       "targetDate": "2026-12-01",
-      "status": "open",
+      "status": "resolved",
       "persistenceCall": 0,
       "rollingMeanCall": 0,
-      "outcome": null,
-      "outcomeObservationDate": null,
-      "outcomeValue": null
+      "outcome": 1,
+      "outcomeObservationDate": "2026-12-01",
+      "outcomeValue": 33.0853918
     },
     {
       "id": "2026-11-16-treasury-held-public-7d",
@@ -214,12 +214,12 @@
       "threshold": 40.6572954788,
       "unit": "USD trillions",
       "targetDate": "2026-12-01",
-      "status": "open",
+      "status": "resolved",
       "persistenceCall": 0,
       "rollingMeanCall": 0,
-      "outcome": null,
-      "outcomeObservationDate": null,
-      "outcomeValue": null
+      "outcome": 1,
+      "outcomeObservationDate": "2026-12-01",
+      "outcomeValue": 40.8495912
     },
     {
       "id": "2026-11-16-treasury-total-debt-7d",
