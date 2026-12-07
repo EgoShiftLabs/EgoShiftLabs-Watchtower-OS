@@ -409,8 +409,128 @@
       },
       "status": "open",
       "resolution": null
+    },
+    {
+      "id": "2026-12-07-treasury-total-debt-7d",
+      "cohort": "2026-12-07",
+      "createdAt": "2026-12-07T15:16:57.125Z",
+      "kind": "deterministic-public-baselines",
+      "policy": "weekly-two-horizons-v1",
+      "question": "Will U.S. total public debt outstanding be at or above 40.8092959 USD trillions on the first recorded observation on or after 2026-12-14?",
+      "sourceName": "U.S. Treasury FiscalData",
+      "sourceRetrievedAt": "2026-12-07T15:16:56.669Z",
+      "binding": {
+        "schema": "watchtower-threshold-v1",
+        "seriesId": "treasury-total-debt",
+        "seriesLabel": "U.S. total public debt outstanding",
+        "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny",
+        "unit": "USD trillions",
+        "originalObservationDate": "2026-12-03",
+        "originalValue": 40.8092959,
+        "targetDate": "2026-12-14",
+        "threshold": 40.8092959,
+        "comparator": "gte",
+        "persistenceCall": 1,
+        "rule": "first-observation-on-or-after-target-within-7-calendar-days"
+      },
+      "modelCalls": {
+        "persistence": 1,
+        "rollingMean7": 1
+      },
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "id": "2026-12-07-treasury-total-debt-14d",
+      "cohort": "2026-12-07",
+      "createdAt": "2026-12-07T15:16:57.125Z",
+      "kind": "deterministic-public-baselines",
+      "policy": "weekly-two-horizons-v1",
+      "question": "Will U.S. total public debt outstanding be at or above 40.8501051959 USD trillions on the first recorded observation on or after 2026-12-21?",
+      "sourceName": "U.S. Treasury FiscalData",
+      "sourceRetrievedAt": "2026-12-07T15:16:56.669Z",
+      "binding": {
+        "schema": "watchtower-threshold-v1",
+        "seriesId": "treasury-total-debt",
+        "seriesLabel": "U.S. total public debt outstanding",
+        "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny",
+        "unit": "USD trillions",
+        "originalObservationDate": "2026-12-03",
+        "originalValue": 40.8092959,
+        "targetDate": "2026-12-21",
+        "threshold": 40.8501051959,
+        "comparator": "gte",
+        "persistenceCall": 0,
+        "rule": "first-observation-on-or-after-target-within-7-calendar-days"
+      },
+      "modelCalls": {
+        "persistence": 0,
+        "rollingMean7": 0
+      },
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "id": "2026-12-07-treasury-held-public-7d",
+      "cohort": "2026-12-07",
+      "createdAt": "2026-12-07T15:16:57.125Z",
+      "kind": "deterministic-public-baselines",
+      "policy": "weekly-two-horizons-v1",
+      "question": "Will Federal debt held by public be at or above 33.0662773 USD trillions on the first recorded observation on or after 2026-12-14?",
+      "sourceName": "U.S. Treasury FiscalData",
+      "sourceRetrievedAt": "2026-12-07T15:16:56.669Z",
+      "binding": {
+        "schema": "watchtower-threshold-v1",
+        "seriesId": "treasury-held-public",
+        "seriesLabel": "Federal debt held by public",
+        "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny",
+        "unit": "USD trillions",
+        "originalObservationDate": "2026-12-03",
+        "originalValue": 33.0662773,
+        "targetDate": "2026-12-14",
+        "threshold": 33.0662773,
+        "comparator": "gte",
+        "persistenceCall": 1,
+        "rule": "first-observation-on-or-after-target-within-7-calendar-days"
+      },
+      "modelCalls": {
+        "persistence": 1,
+        "rollingMean7": 0
+      },
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "id": "2026-12-07-treasury-held-public-14d",
+      "cohort": "2026-12-07",
+      "createdAt": "2026-12-07T15:16:57.125Z",
+      "kind": "deterministic-public-baselines",
+      "policy": "weekly-two-horizons-v1",
+      "question": "Will Federal debt held by public be at or above 33.0993435773 USD trillions on the first recorded observation on or after 2026-12-21?",
+      "sourceName": "U.S. Treasury FiscalData",
+      "sourceRetrievedAt": "2026-12-07T15:16:56.669Z",
+      "binding": {
+        "schema": "watchtower-threshold-v1",
+        "seriesId": "treasury-held-public",
+        "seriesLabel": "Federal debt held by public",
+        "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny",
+        "unit": "USD trillions",
+        "originalObservationDate": "2026-12-03",
+        "originalValue": 33.0662773,
+        "targetDate": "2026-12-21",
+        "threshold": 33.0993435773,
+        "comparator": "gte",
+        "persistenceCall": 0,
+        "rule": "first-observation-on-or-after-target-within-7-calendar-days"
+      },
+      "modelCalls": {
+        "persistence": 0,
+        "rollingMean7": 0
+      },
+      "status": "open",
+      "resolution": null
     }
   ],
-  "updatedAt": "2026-12-03T18:08:46.432Z",
+  "updatedAt": "2026-12-07T15:16:57.125Z",
   "notice": "Public research baseline predictions only. No human probabilities or personalized records. Future outcomes remain unknown until a qualifying original observation is published."
 }
