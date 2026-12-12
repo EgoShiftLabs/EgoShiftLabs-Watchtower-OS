@@ -1,46 +1,46 @@
 {
   "schema": "watchtower-chief-brief-v1",
-  "generatedAt": "2026-12-11T20:49:54.061Z",
+  "generatedAt": "2026-12-12T19:37:55.394Z",
   "status": "public-only",
   "title": "CHIEF Public Intelligence Digest",
   "items": [
     {
       "id": "treasury-total-debt",
       "title": "U.S. total public debt outstanding",
-      "observationDate": "2026-12-09",
+      "observationDate": "2026-12-10",
       "sourceName": "U.S. Treasury FiscalData",
       "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny",
-      "finding": "40.789 USD trillions; 0.0918% lower than the preceding published record",
+      "finding": "40.8068 USD trillions; 0.0435% higher than the preceding published record",
       "type": "observed",
       "confidence": "Official source; observation does not imply a causal mechanism."
     },
     {
       "id": "treasury-held-public",
       "title": "U.S. federal debt held by the public",
-      "observationDate": "2026-12-09",
+      "observationDate": "2026-12-10",
       "sourceName": "U.S. Treasury FiscalData",
       "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny",
-      "finding": "33.0385 USD trillions; 0.0046% lower than the preceding published record",
+      "finding": "33.041 USD trillions; 0.0073% higher than the preceding published record",
       "type": "observed",
       "confidence": "Official source; observation does not imply a causal mechanism."
     },
     {
       "id": "usgs-quake-count",
       "title": "M4.5+ earthquakes in rolling 24 hours",
-      "observationDate": "2026-12-11",
+      "observationDate": "2026-12-12",
       "sourceName": "U.S. Geological Survey",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson",
-      "finding": "12 events",
+      "finding": "13 events",
       "type": "observed",
       "confidence": "Official source; observation does not imply a causal mechanism."
     },
     {
       "id": "usgs-largest-quake",
       "title": "Largest M4.5+ event in rolling 24 hours",
-      "observationDate": "2026-12-11",
+      "observationDate": "2026-12-12",
       "sourceName": "U.S. Geological Survey",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson",
-      "finding": "5.2 magnitude",
+      "finding": "5.4 magnitude",
       "type": "observed",
       "confidence": "Official source; observation does not imply a causal mechanism."
     }
@@ -49,9 +49,9 @@
     {
       "id": "treasury-total-debt",
       "historyCount": 140,
-      "observationDate": "2026-12-09",
-      "persistenceMae": 0.02734545615384587,
-      "rollingMae": 0.056311261428571464,
+      "observationDate": "2026-12-10",
+      "persistenceMae": 0.027272755384615103,
+      "rollingMae": 0.05612249098901096,
       "window": 7,
       "evaluationCount": 130,
       "unit": "USD trillions"
@@ -59,9 +59,9 @@
     {
       "id": "treasury-held-public",
       "historyCount": 140,
-      "observationDate": "2026-12-09",
-      "persistenceMae": 0.017020659230769106,
-      "rollingMae": 0.05182147736263747,
+      "observationDate": "2026-12-10",
+      "persistenceMae": 0.016954564615384516,
+      "rollingMae": 0.05129380472527483,
       "window": 7,
       "evaluationCount": 130,
       "unit": "USD trillions"
