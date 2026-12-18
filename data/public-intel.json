@@ -1,7 +1,7 @@
 {
   "schema": "watchtower-public-intel-v1",
   "status": "active",
-  "retrievedAt": "2026-12-18T10:31:53.743Z",
+  "retrievedAt": "2026-12-18T20:31:12.055Z",
   "observations": [
     {
       "id": "treasury-total-debt",
@@ -33,7 +33,7 @@
       "sourceName": "U.S. Geological Survey",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson",
       "observationDate": "2026-12-18",
-      "value": 11,
+      "value": 13,
       "unit": "events",
       "indicator": "earthquakes_day"
     },
@@ -43,7 +43,7 @@
       "sourceName": "U.S. Geological Survey",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson",
       "observationDate": "2026-12-18",
-      "value": 5.9,
+      "value": 7.1,
       "unit": "magnitude",
       "indicator": "earthquakes_day_max"
     }
