@@ -1,7 +1,7 @@
 {
   "schema": "watchtower-history-v1",
   "status": "active",
-  "retrievedAt": "2026-12-21T11:47:04.195Z",
+  "retrievedAt": "2026-12-21T23:00:10.926Z",
   "series": [
     {
       "id": "treasury-total-debt",
@@ -12,10 +12,6 @@
       "frequency": "business-day",
       "method": "Original public debt STOCK; not market interest yield",
       "points": [
-        {
-          "date": "2026-05-29",
-          "value": 39.2077596
-        },
         {
           "date": "2026-06-01",
           "value": 39.1955023
@@ -571,6 +567,10 @@
         {
           "date": "2026-12-17",
           "value": 40.8593756
+        },
+        {
+          "date": "2026-12-18",
+          "value": 40.8586944
         }
       ]
     },
@@ -583,10 +583,6 @@
       "frequency": "business-day",
       "method": "Original public debt STOCK; not market interest yield",
       "points": [
-        {
-          "date": "2026-05-29",
-          "value": 31.5153698
-        },
         {
           "date": "2026-06-01",
           "value": 31.5813734
@@ -1142,6 +1138,10 @@
         {
           "date": "2026-12-17",
           "value": 33.0795108
+        },
+        {
+          "date": "2026-12-18",
+          "value": 33.0774432
         }
       ]
     }
