@@ -1,7 +1,7 @@
 {
   "schema": "watchtower-history-v1",
   "status": "active",
-  "retrievedAt": "2026-12-20T20:03:13.075Z",
+  "retrievedAt": "2026-12-21T11:47:04.195Z",
   "series": [
     {
       "id": "treasury-total-debt",
