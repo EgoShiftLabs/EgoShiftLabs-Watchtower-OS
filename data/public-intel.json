@@ -1,18 +1,18 @@
 {
   "schema": "watchtower-public-intel-v1",
   "status": "active",
-  "retrievedAt": "2026-12-24T21:17:30.340Z",
+  "retrievedAt": "2026-12-25T11:30:07.103Z",
   "observations": [
     {
       "id": "treasury-total-debt",
       "label": "U.S. total public debt outstanding",
       "sourceName": "U.S. Treasury FiscalData",
       "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny",
-      "observationDate": "2026-12-22",
-      "value": 40.8651,
+      "observationDate": "2026-12-23",
+      "value": 40.8339,
       "unit": "USD trillions",
-      "previousValue": 40.8668,
-      "changePct": -0.0043,
+      "previousValue": 40.8651,
+      "changePct": -0.0762,
       "indicator": "tot_pub_debt_out_amt"
     },
     {
@@ -20,11 +20,11 @@
       "label": "U.S. federal debt held by the public",
       "sourceName": "U.S. Treasury FiscalData",
       "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny",
-      "observationDate": "2026-12-22",
-      "value": 33.0585,
+      "observationDate": "2026-12-23",
+      "value": 33.0537,
       "unit": "USD trillions",
-      "previousValue": 33.0782,
-      "changePct": -0.0598,
+      "previousValue": 33.0585,
+      "changePct": -0.0143,
       "indicator": "debt_held_public_amt"
     },
     {
@@ -32,8 +32,8 @@
       "label": "M4.5+ earthquakes in rolling 24 hours",
       "sourceName": "U.S. Geological Survey",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson",
-      "observationDate": "2026-12-24",
-      "value": 17,
+      "observationDate": "2026-12-25",
+      "value": 12,
       "unit": "events",
       "indicator": "earthquakes_day"
     },
@@ -42,8 +42,8 @@
       "label": "Largest M4.5+ event in rolling 24 hours",
       "sourceName": "U.S. Geological Survey",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson",
-      "observationDate": "2026-12-24",
-      "value": 5.4,
+      "observationDate": "2026-12-25",
+      "value": 5.3,
       "unit": "magnitude",
       "indicator": "earthquakes_day_max"
     }
