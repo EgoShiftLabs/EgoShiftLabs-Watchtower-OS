@@ -1,6 +1,6 @@
 {
   "schema": "watchtower-chief-brief-v1",
-  "generatedAt": "2026-12-27T11:08:52.248Z",
+  "generatedAt": "2026-12-27T20:39:47.509Z",
   "status": "public-only",
   "title": "CHIEF Public Intelligence Digest",
   "items": [
@@ -30,7 +30,7 @@
       "observationDate": "2026-12-27",
       "sourceName": "U.S. Geological Survey",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson",
-      "finding": "10 events",
+      "finding": "13 events",
       "type": "observed",
       "confidence": "Official source; observation does not imply a causal mechanism."
     },
