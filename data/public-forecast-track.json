@@ -675,8 +675,16 @@
         "persistence": 0,
         "rollingMean7": 0
       },
-      "status": "open",
-      "resolution": null
+      "status": "resolved",
+      "resolution": {
+        "outcome": 1,
+        "value": 40.913915,
+        "observationDate": "2026-12-28",
+        "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny",
+        "resolvedAt": "2026-12-29T22:12:49.602Z",
+        "persistenceCorrect": 0,
+        "rollingMeanCorrect": 0
+      }
     },
     {
       "id": "2026-12-14-treasury-held-public-7d",
@@ -743,8 +751,16 @@
         "persistence": 0,
         "rollingMean7": 0
       },
-      "status": "open",
-      "resolution": null
+      "status": "resolved",
+      "resolution": {
+        "outcome": 1,
+        "value": 33.1040155,
+        "observationDate": "2026-12-28",
+        "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny",
+        "resolvedAt": "2026-12-29T22:12:49.602Z",
+        "persistenceCorrect": 0,
+        "rollingMeanCorrect": 0
+      }
     },
     {
       "id": "2026-12-21-treasury-total-debt-7d",
@@ -773,8 +789,16 @@
         "persistence": 1,
         "rollingMean7": 0
       },
-      "status": "open",
-      "resolution": null
+      "status": "resolved",
+      "resolution": {
+        "outcome": 1,
+        "value": 40.913915,
+        "observationDate": "2026-12-28",
+        "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny",
+        "resolvedAt": "2026-12-29T22:12:49.602Z",
+        "persistenceCorrect": 1,
+        "rollingMeanCorrect": 0
+      }
     },
     {
       "id": "2026-12-21-treasury-total-debt-14d",
@@ -833,8 +857,16 @@
         "persistence": 1,
         "rollingMean7": 0
       },
-      "status": "open",
-      "resolution": null
+      "status": "resolved",
+      "resolution": {
+        "outcome": 1,
+        "value": 33.1040155,
+        "observationDate": "2026-12-28",
+        "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny",
+        "resolvedAt": "2026-12-29T22:12:49.602Z",
+        "persistenceCorrect": 1,
+        "rollingMeanCorrect": 0
+      }
     },
     {
       "id": "2026-12-21-treasury-held-public-14d",
@@ -987,6 +1019,6 @@
       "resolution": null
     }
   ],
-  "updatedAt": "2026-12-28T13:03:14.801Z",
+  "updatedAt": "2026-12-29T22:12:49.602Z",
   "notice": "Public research baseline predictions only. No human probabilities or personalized records. Future outcomes remain unknown until a qualifying original observation is published."
 }

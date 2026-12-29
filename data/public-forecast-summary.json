@@ -1,15 +1,15 @@
 {
   "schema": "watchtower-public-track-summary-v1",
   "policy": "weekly-two-horizons-v1",
-  "generatedAt": "2026-12-29T12:29:45.511Z",
+  "generatedAt": "2026-12-29T22:12:49.602Z",
   "created": 28,
-  "open": 10,
-  "resolved": 18,
+  "open": 6,
+  "resolved": 22,
   "unresolvedMissingData": 0,
-  "evaluated": 18,
+  "evaluated": 22,
   "accuracy": {
-    "persistence": 0.5555555555555556,
-    "rollingMean7": 0.2777777777777778
+    "persistence": 0.5454545454545454,
+    "rollingMean7": 0.22727272727272727
   },
   "recentRecords": [
     {
@@ -119,12 +119,12 @@
       "threshold": 33.0795108,
       "unit": "USD trillions",
       "targetDate": "2026-12-28",
-      "status": "open",
+      "status": "resolved",
       "persistenceCall": 1,
       "rollingMeanCall": 0,
-      "outcome": null,
-      "outcomeObservationDate": null,
-      "outcomeValue": null
+      "outcome": 1,
+      "outcomeObservationDate": "2026-12-28",
+      "outcomeValue": 33.1040155
     },
     {
       "id": "2026-12-21-treasury-total-debt-14d",
@@ -157,12 +157,12 @@
       "threshold": 40.8593756,
       "unit": "USD trillions",
       "targetDate": "2026-12-28",
-      "status": "open",
+      "status": "resolved",
       "persistenceCall": 1,
       "rollingMeanCall": 0,
-      "outcome": null,
-      "outcomeObservationDate": null,
-      "outcomeValue": null
+      "outcome": 1,
+      "outcomeObservationDate": "2026-12-28",
+      "outcomeValue": 40.913915
     },
     {
       "id": "2026-12-14-treasury-held-public-14d",
@@ -176,12 +176,12 @@
       "threshold": 33.0739992583,
       "unit": "USD trillions",
       "targetDate": "2026-12-28",
-      "status": "open",
+      "status": "resolved",
       "persistenceCall": 0,
       "rollingMeanCall": 0,
-      "outcome": null,
-      "outcomeObservationDate": null,
-      "outcomeValue": null
+      "outcome": 1,
+      "outcomeObservationDate": "2026-12-28",
+      "outcomeValue": 33.1040155
     },
     {
       "id": "2026-12-14-treasury-held-public-7d",
@@ -214,12 +214,12 @@
       "threshold": 40.8475723656,
       "unit": "USD trillions",
       "targetDate": "2026-12-28",
-      "status": "open",
+      "status": "resolved",
       "persistenceCall": 0,
       "rollingMeanCall": 0,
-      "outcome": null,
-      "outcomeObservationDate": null,
-      "outcomeValue": null
+      "outcome": 1,
+      "outcomeObservationDate": "2026-12-28",
+      "outcomeValue": 40.913915
     },
     {
       "id": "2026-12-14-treasury-total-debt-7d",
