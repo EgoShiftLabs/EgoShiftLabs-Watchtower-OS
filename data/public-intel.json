@@ -1,7 +1,7 @@
 {
   "schema": "watchtower-public-intel-v1",
   "status": "active",
-  "retrievedAt": "2026-12-29T22:12:49.116Z",
+  "retrievedAt": "2026-12-30T11:51:52.294Z",
   "observations": [
     {
       "id": "treasury-total-debt",
@@ -32,7 +32,7 @@
       "label": "M4.5+ earthquakes in rolling 24 hours",
       "sourceName": "U.S. Geological Survey",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson",
-      "observationDate": "2026-12-29",
+      "observationDate": "2026-12-30",
       "value": 7,
       "unit": "events",
       "indicator": "earthquakes_day"
@@ -42,7 +42,7 @@
       "label": "Largest M4.5+ event in rolling 24 hours",
       "sourceName": "U.S. Geological Survey",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson",
-      "observationDate": "2026-12-29",
+      "observationDate": "2026-12-30",
       "value": 5.3,
       "unit": "magnitude",
       "indicator": "earthquakes_day_max"
