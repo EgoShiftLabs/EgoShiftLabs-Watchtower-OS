@@ -1,26 +1,26 @@
 {
   "schema": "watchtower-chief-brief-v1",
-  "generatedAt": "2026-12-31T12:17:24.808Z",
+  "generatedAt": "2026-12-31T21:51:46.672Z",
   "status": "public-only",
   "title": "CHIEF Public Intelligence Digest",
   "items": [
     {
       "id": "treasury-total-debt",
       "title": "U.S. total public debt outstanding",
-      "observationDate": "2026-12-29",
+      "observationDate": "2026-12-30",
       "sourceName": "U.S. Treasury FiscalData",
       "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny",
-      "finding": "40.899 USD trillions; 0.0365% lower than the preceding published record",
+      "finding": "40.9021 USD trillions; 0.0077% higher than the preceding published record",
       "type": "observed",
       "confidence": "Official source; observation does not imply a causal mechanism."
     },
     {
       "id": "treasury-held-public",
       "title": "U.S. federal debt held by the public",
-      "observationDate": "2026-12-29",
+      "observationDate": "2026-12-30",
       "sourceName": "U.S. Treasury FiscalData",
       "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny",
-      "finding": "33.0782 USD trillions; 0.0781% lower than the preceding published record",
+      "finding": "33.0787 USD trillions; 0.0016% higher than the preceding published record",
       "type": "observed",
       "confidence": "Official source; observation does not imply a causal mechanism."
     },
@@ -30,7 +30,7 @@
       "observationDate": "2026-12-31",
       "sourceName": "U.S. Geological Survey",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson",
-      "finding": "14 events",
+      "finding": "7 events",
       "type": "observed",
       "confidence": "Official source; observation does not imply a causal mechanism."
     },
@@ -49,9 +49,9 @@
     {
       "id": "treasury-total-debt",
       "historyCount": 140,
-      "observationDate": "2026-12-29",
-      "persistenceMae": 0.0275005038461538,
-      "rollingMae": 0.055512448681318625,
+      "observationDate": "2026-12-30",
+      "persistenceMae": 0.027524020769230672,
+      "rollingMae": 0.05550392098901097,
       "window": 7,
       "evaluationCount": 130,
       "unit": "USD trillions"
@@ -59,9 +59,9 @@
     {
       "id": "treasury-held-public",
       "historyCount": 140,
-      "observationDate": "2026-12-29",
-      "persistenceMae": 0.016721348461538454,
-      "rollingMae": 0.050991872417582615,
+      "observationDate": "2026-12-30",
+      "persistenceMae": 0.016719197692307692,
+      "rollingMae": 0.05089325868131891,
       "window": 7,
       "evaluationCount": 130,
       "unit": "USD trillions"

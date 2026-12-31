@@ -1,18 +1,18 @@
 {
   "schema": "watchtower-public-intel-v1",
   "status": "active",
-  "retrievedAt": "2026-12-31T12:17:24.808Z",
+  "retrievedAt": "2026-12-31T21:51:46.672Z",
   "observations": [
     {
       "id": "treasury-total-debt",
       "label": "U.S. total public debt outstanding",
       "sourceName": "U.S. Treasury FiscalData",
       "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny",
-      "observationDate": "2026-12-29",
-      "value": 40.899,
+      "observationDate": "2026-12-30",
+      "value": 40.9021,
       "unit": "USD trillions",
-      "previousValue": 40.9139,
-      "changePct": -0.0365,
+      "previousValue": 40.899,
+      "changePct": 0.0077,
       "indicator": "tot_pub_debt_out_amt"
     },
     {
@@ -20,11 +20,11 @@
       "label": "U.S. federal debt held by the public",
       "sourceName": "U.S. Treasury FiscalData",
       "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny",
-      "observationDate": "2026-12-29",
-      "value": 33.0782,
+      "observationDate": "2026-12-30",
+      "value": 33.0787,
       "unit": "USD trillions",
-      "previousValue": 33.104,
-      "changePct": -0.0781,
+      "previousValue": 33.0782,
+      "changePct": 0.0016,
       "indicator": "debt_held_public_amt"
     },
     {
@@ -33,7 +33,7 @@
       "sourceName": "U.S. Geological Survey",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson",
       "observationDate": "2026-12-31",
-      "value": 14,
+      "value": 7,
       "unit": "events",
       "indicator": "earthquakes_day"
     },
