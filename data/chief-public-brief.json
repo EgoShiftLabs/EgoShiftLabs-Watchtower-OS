@@ -1,6 +1,6 @@
 {
   "schema": "watchtower-chief-brief-v1",
-  "generatedAt": "2026-12-31T21:51:46.672Z",
+  "generatedAt": "2027-01-01T12:46:46.433Z",
   "status": "public-only",
   "title": "CHIEF Public Intelligence Digest",
   "items": [
@@ -27,20 +27,20 @@
     {
       "id": "usgs-quake-count",
       "title": "M4.5+ earthquakes in rolling 24 hours",
-      "observationDate": "2026-12-31",
+      "observationDate": "2027-01-01",
       "sourceName": "U.S. Geological Survey",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson",
-      "finding": "7 events",
+      "finding": "6 events",
       "type": "observed",
       "confidence": "Official source; observation does not imply a causal mechanism."
     },
     {
       "id": "usgs-largest-quake",
       "title": "Largest M4.5+ event in rolling 24 hours",
-      "observationDate": "2026-12-31",
+      "observationDate": "2027-01-01",
       "sourceName": "U.S. Geological Survey",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson",
-      "finding": "6 magnitude",
+      "finding": "5.1 magnitude",
       "type": "observed",
       "confidence": "Official source; observation does not imply a causal mechanism."
     }
