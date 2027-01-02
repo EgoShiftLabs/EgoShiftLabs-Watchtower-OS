@@ -1,7 +1,7 @@
 {
   "schema": "watchtower-public-track-summary-v1",
   "policy": "weekly-two-horizons-v1",
-  "generatedAt": "2027-01-02T11:27:54.030Z",
+  "generatedAt": "2027-01-02T20:44:21.280Z",
   "created": 28,
   "open": 6,
   "resolved": 22,
